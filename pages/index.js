@@ -8,7 +8,7 @@
 *
 *  Name: Liyyu Satuhati    Student ID: 103621249    Date: 2026-04-07
 *
-*  Vercel App (Deployed) Link: _____________________________________________________
+*  Vercel App (Deployed) Link: https://my-app-chi-beige-86.vercel.app/
 *
 **********************************************************************************/
 
